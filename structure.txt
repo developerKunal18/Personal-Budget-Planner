@@ -1,0 +1,26 @@
+Features
+Add monthly income.
+Add and manage expenses.
+Create expense categories.
+Set monthly spending limits.
+Track category-wise expenses.
+Calculate remaining budget.
+View monthly financial reports.
+Search transactions.
+Delete transactions.
+Store data in JSON files.
+Display savings and spending statistics.
+
+1. Folder structure:
+Personal_Budget_Planner/
+│
+├── main.py
+├── budget_manager.py
+├── storage.py
+├── reports.py
+├── data/
+│   ├── transactions.json
+│   └── budgets.json
+├── requirements.txt
+├── .gitignore
+└── README.md
